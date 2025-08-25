@@ -13,11 +13,12 @@ import FormularioContato from './components/Formulario'
 import Carrinho from './components/Carrinho'
 import Faq from './components/FaqInterativo'
 import ListaDeNomes from './components/ListaDeNomes'
+import Tarefas from './components/ListaDeTarefa'
 
 function App() {
   return (
     <div>
-      <ListaDeNomes />
+<Tarefas />
       </div>
   )
 }
